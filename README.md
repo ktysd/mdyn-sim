@@ -1,5 +1,3 @@
-# 機械力学のシミュレーション教材
+引っ越しました！
 
-コンテンツはこちら
-
-* <https://github.com/ktysd/mdyn-sim/wiki>
+* <https://github.com/ktysd-lab/kylec/wiki/mechDyn/>
